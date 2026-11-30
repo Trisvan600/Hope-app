@@ -53,7 +53,7 @@ LEFT JOIN (
 --   SELECT * FROM v_payment_balance
 --    WHERE transno IN ('TR000001', 'TR000004', 'TR000008') ORDER BY transno;
 --     TR000001  total 3284.70  paid 3284.70  balance    0.00  PAID
---     TR000004  total 5700.04  paid 3700.40  balance 2000.04  PARTIAL
+--     TR000004  total 5700.04  paid 3700.40  balance 1999.64  PARTIAL
 --     TR000008  total 1492.42  paid 1000.00  balance  492.42  PARTIAL
 --
 --   SELECT status, count(*) FROM v_payment_balance GROUP BY status ORDER BY status;
