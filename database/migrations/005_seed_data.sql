@@ -78,11 +78,14 @@ ON CONFLICT (right_code) DO UPDATE
         module_code = EXCLUDED.module_code,
         is_deleted = false;
 
+-- Starter Superadmin accounts. The e-mails below are PLACEHOLDERS so that no real
+-- e-mail is kept in the repo. After a rebuild, an admin replaces them with the
+-- real team e-mails (run separately in the SQL Editor, not committed).
 INSERT INTO app_user (email, full_name, role_code) VALUES
-    ('migsjavierbiacolo21@gmail.com',          'Carlos Miguel Biacolo',    'SUPERADMIN'),
-    ('tristanivan.delrosario@neu.edu.ph',      'Tristan Ivan Del Rosario', 'SUPERADMIN'),
-    ('ariahlin.valencia@neu.edu.ph',           'Ariah Lin Valencia',       'SUPERADMIN'),
-    ('princelawrence.alarcon@neu.edu.ph',      'Prince Lawrence Alarcon',  'SUPERADMIN'),
-    ('jairah.gregorio@neu.edu.ph',             'Jairah Gregorio',          'SUPERADMIN')
+    ('admin1@example.com', 'Admin One',   'SUPERADMIN'),
+    ('admin2@example.com', 'Admin Two',   'SUPERADMIN'),
+    ('admin3@example.com', 'Admin Three', 'SUPERADMIN'),
+    ('admin4@example.com', 'Admin Four',  'SUPERADMIN'),
+    ('admin5@example.com', 'Admin Five',  'SUPERADMIN')
 ON CONFLICT (lower(email)) WHERE NOT is_deleted DO NOTHING;
 
