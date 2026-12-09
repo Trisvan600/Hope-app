@@ -1,0 +1,8 @@
+Task ID: S3-UIX-01
+
+What I Did:
+I built an interactive HRIS wireframe prototype featuring an Employee Directory with multi-facet filtering and table/card views, a tabbed Employee Profile with RBAC masking, and drawers/modals for onboarding, role changes, and time off. I also added wireframe controls to switch between Lo-Fi Sketch and Mid-Fi Spec modes, toggle the blueprint grid, and inspect UX annotation notes.
+
+How I Checked It:
+I verified the interactive flows directly in the code's state logic and DOM rendering functions such as filtering, profile switching, checklist toggling, onboarding steps, role updates, and leave logging—to ensure the UI updates as expected. I also reviewed the layout structure, responsive classes, and fidelity/annotation toggles to confirm the wireframe controls behave consistently across views.
+  
