@@ -1,0 +1,5 @@
+What I did:
+I built the high-fidelity HOPE App UI prototype, featuring the login, registration, dashboard, and user management screens. I also included a user rights modal, toast notifications, and a slide-out developer handoff drawer with design system notes.
+
+How I checked it:
+I inspected each screen's visual hierarchy, responsive layout, and interactive state changes across screen switches, forms, and modals. I also evaluated navigation sync, form validation, and accessibility details to identify usability issues and recommended fixes.  
