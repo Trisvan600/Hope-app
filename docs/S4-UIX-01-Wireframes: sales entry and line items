@@ -1,0 +1,7 @@
+Task ID: S4-UIX-01
+
+What I Did
+I built an interactive Sales Order Entry & Line Items prototype featuring customer and order metadata controls, a dynamic line-item table with SKU presets and section rows, real-time financial and tax totals, a PDF preview modal, and a Low-Fi Wireframe / High-Fi UI toggle with UX callouts.
+
+How I Checked It
+I traced the JavaScript state logic and calculation functions including customer and currency updates, line-item CRUD and SKU selection, real-time subtotal/discount/tax/grand-total formulas, and modal/callout toggles to verify they stay synchronized. I also reviewed the HTML structure, Tailwind classes, and input/output formatting to make sure the layout and interactive controls work as intended.
