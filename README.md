@@ -2,6 +2,12 @@
 
 **HOPE App** is a web-based application developed as a four-sprint (eight-week) Scrum project. It provides a centralized platform for user authentication and the management of user, customer, and product information.
 
+## Live Application
+
+Access the deployed HOPE App here:
+
+[HOPE App – Live Website](https://rainbow-souffle-f53ffa.netlify.app)
+
 ## Project Overview
 
 The project focuses on developing a web application that integrates authentication, user management, customer records, product information, and database services.
